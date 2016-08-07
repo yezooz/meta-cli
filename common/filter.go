@@ -1,7 +1,7 @@
 package common
 
 import (
-	"github.com/yezooz/filter/common/model"
+	"github.com/epic-glue/meta-cli/common/model"
 	"net/url"
 	"regexp"
 )

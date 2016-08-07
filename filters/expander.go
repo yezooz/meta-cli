@@ -1,7 +1,7 @@
 package filters
 
 import (
-	"github.com/yezooz/filter/common/model"
+	"github.com/epic-glue/meta-cli/common/model"
 	"log"
 	"net/http"
 	"net/url"

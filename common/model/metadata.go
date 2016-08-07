@@ -1,7 +1,7 @@
 package model
 
 import (
-	"github.com/yezooz/common/model"
+	"github.com/epic-glue/common-cli/model"
 	"net/url"
 )
 
