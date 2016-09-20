@@ -1,7 +1,7 @@
 package model
 
 import (
-	"github.com/epic-glue/common-cli/model"
+	"gitlab.com/epicglue/common-cli/model"
 	"net/url"
 )
 

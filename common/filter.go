@@ -1,7 +1,7 @@
 package common
 
 import (
-	"github.com/epic-glue/meta-cli/common/model"
+	"gitlab.com/epicglue/meta-cli/common/model"
 	"net/url"
 	"regexp"
 )
